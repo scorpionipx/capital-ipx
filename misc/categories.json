@@ -1,0 +1,103 @@
+{
+  "Housing": {
+    "Rent": {},
+    "Mortgage": {},
+    "Property Taxes": {},
+    "Home Repairs & Maintenance": {},
+    "HOA Fees": {}
+  },
+  "Utilities": {
+    "Electricity": {},
+    "Gas": {},
+    "Water": {},
+    "Internet": {},
+    "Phone": {},
+    "Trash": {}
+  },
+  "Food": {
+    "Groceries": {},
+    "Restaurants": {},
+    "Takeout & Delivery": {},
+    "Coffee & Snacks": {},
+	"Drinks": {}
+  },
+  "Transportation": {
+    "Car Payment": {},
+    "Fuel": {},
+    "Public Transit": {},
+    "Rideshare & Taxi": {},
+    "Parking": {},
+    "Vehicle Maintenance": {},
+    "Vehicle Service": {},
+    "Tolls": {}
+  },
+  "Insurance": {
+    "Health": {},
+    "Auto": {},
+    "Home & Renters": {},
+    "Life": {},
+    "Disability": {},
+	"Salary": {}
+  },
+  "Healthcare": {
+    "Doctor Visits": {},
+    "Prescriptions": {},
+    "Dental": {},
+    "Vision": {},
+    "Therapy & Mental Health": {}
+  },
+  "Debt & Loans": {
+    "Credit Card Payments": {},
+    "Student Loans": {},
+    "Personal Loans": {}
+  },
+  "Savings & Investments": {
+    "Retirement Contributions": {},
+    "Emergency Fund": {},
+    "Brokerage": {}
+  },
+  "Personal & Family": {
+    "Clothing": {},
+    "Haircuts & Grooming": {},
+    "Toiletries": {},
+    "Childcare": {},
+    "Pet Care": {},
+    "Education & Tuition": {}
+  },
+  "Entertainment & Leisure": {
+    "Streaming Services": {},
+    "Hobbies": {},
+    "Events": {},
+    "Subscriptions": {},
+    "Books": {},
+    "Games": {}
+  },
+  "Travel": {
+    "Flights": {},
+    "Hotels": {},
+    "Vacation Spending": {}
+  },
+  "Shopping": {
+    "Household Goods": {},
+    "Electronics": {},
+    "Furniture": {},
+    "General Purchases": {}
+  },
+  "Gifts & Donations": {
+    "Gifts": {},
+    "Charitable Giving": {}
+  },
+  "Fees & Taxes": {
+    "Bank Fees": {},
+    "Income Taxes": {},
+    "Professional & Legal Fees": {}
+  },
+  "Business & Work": {
+    "Work Supplies": {},
+    "Professional Development": {},
+    "Memberships": {}
+  },
+  "Miscellaneous": {
+    "Other": {}
+  }
+}

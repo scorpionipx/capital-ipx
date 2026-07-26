@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+/* Design tokens. Light theme: white surfaces, near-black ink, red accent.
+   Dark theme: black surfaces, white ink, the SAME red accent — "predominantly
+   black, red and white" per spec. Components use bg-surface/text-ink/etc,
+   which flip automatically when .dark is toggled on <html> (lib/theme.ts). */
+@theme {
+  --color-surface: #ffffff;
+  --color-surface-alt: #f7f7f8;
+  --color-surface-raised: #ffffff;
+  --color-ink: #111113;
+  --color-ink-muted: #6b6b70;
+  --color-border: #e4e4e7;
+  --color-brand: #dc2626;
+  --color-brand-strong: #991b1b;
+  --color-brand-ink: #ffffff;
+  --color-income: #16a34a;
+  --color-expense: #dc2626;
+
+  /* Categorical chart palette (identity encoding, fixed order — never
+     cycled/generated past slot 6; validated for CVD + contrast against this
+     theme's light/dark surfaces). */
+  --color-chart-cat-1: #2a78d6; /* blue */
+  --color-chart-cat-2: #eb6834; /* orange */
+  --color-chart-cat-3: #1baf7a; /* aqua */
+  --color-chart-cat-4: #eda100; /* yellow */
+  --color-chart-cat-5: #e87ba4; /* magenta */
+  --color-chart-cat-6: #008300; /* green */
+}
+
+.dark {
+  color-scheme: dark; /* native widgets: date pickers, selects, scrollbars */
+  --color-surface: #0a0a0a;
+  --color-surface-alt: #161618;
+  --color-surface-raised: #18181b;
+  --color-ink: #f4f4f5;
+  --color-ink-muted: #a1a1aa;
+  --color-border: #27272a;
+  --color-brand: #ef4444;
+  --color-brand-strong: #f87171;
+  --color-brand-ink: #ffffff;
+  --color-income: #4ade80;
+  --color-expense: #f87171;
+
+  --color-chart-cat-1: #3987e5;
+  --color-chart-cat-2: #d95926;
+  --color-chart-cat-3: #199e70;
+  --color-chart-cat-4: #c98500;
+  --color-chart-cat-5: #d55181;
+  --color-chart-cat-6: #008300;
+}
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background-color: var(--color-surface-alt);
+  color: var(--color-ink);
+}
+
+button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
+
+/* Tailwind's preflight resets the browser default button cursor to "default";
+   restore the expected pointer affordance on every clickable button. */
+button:not(:disabled) { cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+
+[class*="text-3xl"], [class*="text-4xl"], [class*="text-5xl"] {
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--color-brand) 45%, transparent);
+  outline-offset: 2px;
+}
+
+input, select, textarea {
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+  border-color: var(--color-border);
+}
+
+::placeholder { color: var(--color-ink-muted); }

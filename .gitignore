@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Wrangler / Cloudflare local state (includes local D1 sqlite files)
+.wrangler/
+worker-configuration.d.ts
+
+# Local secrets — NEVER commit
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*

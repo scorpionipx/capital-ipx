@@ -1,0 +1,34 @@
+# Capital IPX — Cloudflare Worker configuration
+# Secrets (NEVER put values here — use `wrangler secret put <NAME>`):
+#   BETTER_AUTH_SECRET   session signing key
+#   PASSWORD_PEPPER      app-wide password pepper (must never change once real users exist)
+#   GOOGLE_CLIENT_SECRET Google OAuth client secret
+
+name = "capital-ipx"
+main = "./src/worker/index.ts"
+compatibility_date = "2026-04-26"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+not_found_handling = "single-page-application"
+run_worker_first = ["/api/*"]
+
+[observability]
+enabled = true
+
+[vars]
+GOOGLE_CLIENT_ID = ""
+APP_ORIGIN = "http://localhost:5173"
+
+# Session storage for better-auth (secondary storage).
+[[kv_namespaces]]
+binding = "KV"
+# Replace after running: wrangler kv namespace create capital-ipx-kv
+id = "REPLACE_ME_KV_NAMESPACE_ID"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "capital-ipx-db"
+# Replace after running: wrangler d1 create capital-ipx-db
+database_id = "REPLACE_ME_D1_DATABASE_ID"
+migrations_dir = "migrations"
